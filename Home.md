@@ -70,17 +70,19 @@ The first beta version is now released on 18/April/2022 and is available for tes
 The link of the repository is given
 https://github.com/irfanrahmani/OOSA_assignment_repo
 ### 1.4.3 Scope of Subsequent Releases
-The upcoming version of this application will cover the Tracking and Report Generating in pdf format CEO and Manager given as constraint by Sir Inam ul Haq in 2nd Semester. 
+* Database 
+* Queries for SQL execution by this application 
 After that I will proceed with mobile application and Website. 
 ### 1.4.4 Limitations and Exclusions
-As this project is only for learning purpose the android and back-end of web development will also be done in Java. 
+This project do not consist the implementations for the networks and cloud hosting.
+
 Please Install the following prerequisites to test 
-Xampp Server with sql database
-Java Runtime Environment
-For Android 
-Android OS 9 or higher 
+* Xampp Server with sql database
+* Java Runtime Environment
+* For Android 
+Android OS 8.1 or higher 
 ## 1.5 References 
-Will be provided soon. 
+
 
 ![ScreenShot](https://user-images.githubusercontent.com/90835455/163854193-7a74d27f-03d8-4a8f-8e94-fd78653cbe4e.png)
 )
